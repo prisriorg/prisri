@@ -1,0 +1,25 @@
+{
+  "name": "prisri",
+  "version": "1.0.0",
+  "description": "My first packages",
+  "keywords": [
+    "Prisri",
+    "Priyansh",
+    "Srivastava"
+  ],
+  "homepage": "https://github.com/prisriorg/prisri#readme",
+  "bugs": {
+    "url": "https://github.com/prisriorg/prisri/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prisriorg/prisri.git"
+  },
+  "license": "ISC",
+  "author": "Priyansh Srivastava",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
